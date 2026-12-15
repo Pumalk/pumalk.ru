@@ -5,6 +5,10 @@ from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
 
 root = Path(__file__).resolve().parents[1]
+portfolio_links = {
+    'https://pumalk.github.io/vibe-travel-03/', 'https://github.com/Pumalk/vibe-travel-03',
+    'https://pumalk.github.io/baikal_code/', 'https://github.com/Pumalk/baikal_code',
+}
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -24,7 +28,9 @@ for file in [root/'index.html', *sorted((root/'docs').glob('*.html'))]:
             if key not in a:
                 continue
             link = urlsplit(a[key])
-            assert not link.scheme and not link.netloc, (file,a[key])
+            if link.scheme or link.netloc:
+                assert tag == 'a' and key == 'href' and file.name == 'index.html' and a[key] in portfolio_links, (file, a[key])
+                continue
             if link.path:
                 assert (file.parent/unquote(link.path)).is_file(), (file,a[key])
             if not link.path and link.fragment:
