@@ -41,9 +41,11 @@ schema = {
     '@context':'https://schema.org','@graph':[
         business,
         {'@type':'WebSite','@id':base+'#website','url':base,'name':'pumalk','inLanguage':'ru','publisher':{'@id':business['@id']}},
-        {'@type':'Service','@id':base+'#landing-service','name':'Разработка лендингов с формой заявки',
-         'description':'Адаптивные лендинги с коротким брифом для заявок.',
+        {'@type':'Service','@id':base+'#business-services','name':'Баннеры, Telegram-боты и автоматизация',
+         'description':'Баннеры для рекламы, Telegram-боты для записи и настройка обработки заявок.',
          'url':base+'#offer','provider':{'@id':business['@id']}},
+        {'@type':'Service','@id':base+'#landing-service','name':'Разработка сайтов и адаптивная вёрстка',
+         'url':base+'#services-title','provider':{'@id':business['@id']}},
         {'@type':'ItemList','@id':base+'#portfolio','name':'Портфолио pumalk','itemListElement':[
             {'@type':'ListItem','position':1,'name':'Vibe Travel 03','url':'https://pumalk.github.io/vibe-travel-03/'},
             {'@type':'ListItem','position':2,'name':'Природный код Байкала','url':'https://pumalk.github.io/baikal_code/'},
