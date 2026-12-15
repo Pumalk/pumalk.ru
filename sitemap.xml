@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Планируемый адрес; активировать только после подключения домена или указать реальный URL в scripts/prepare-pages.py. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pumalk.ru/</loc></url>
-  <url><loc>https://pumalk.ru/docs/privacy.html</loc></url>
-  <url><loc>https://pumalk.ru/docs/consent.html</loc></url>
-  <url><loc>https://pumalk.ru/docs/cookies.html</loc></url>
-  <url><loc>https://pumalk.ru/docs/terms.html</loc></url>
-</urlset>

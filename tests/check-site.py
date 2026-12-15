@@ -46,11 +46,10 @@ for file in [root/'index.html', *sorted((root/'docs').glob('*.html'))]:
         if tag=='input' and a.get('type')=='checkbox':
             assert 'checked' not in a, file
 
-locs = [e.text for e in ET.parse(root/'sitemap.xml').getroot().iter() if e.tag.endswith('}loc')]
-assert len(locs) == 5
-for loc in locs:
-    path = urlsplit(loc).path.lstrip('/') or 'index.html'
-    assert (root/path).is_file()
+locs = [e.text for e in ET.parse(root/'seo/sitemap.template.xml').getroot().iter() if e.tag.endswith('}loc')]
+assert locs == ['@@SITE_URL@@']
+assert 'Sitemap:' not in (root/'robots.txt').read_text()
+assert 'Sitemap: @@SITE_URL@@sitemap.xml' in (root/'seo/robots.template.txt').read_text()
 for file in [root/'index.html', *root.glob('assets/*.js'), *root.glob('docs/*.html')]:
     content = file.read_text()
     assert not re.search(r'[0-9]{7,}:[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{20,}|-----BEGIN .*PRIVATE KEY-----',content)

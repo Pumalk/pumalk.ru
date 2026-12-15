@@ -1,3 +1,4 @@
-# Preview pages carry noindex in their HTML. Allow crawl so that robots can read it.
+# Temporary preview. The HTML pages themselves keep their noindex directive.
+# Do not submit a preview sitemap. Production is generated in dist/.
 User-agent: *
 Allow: /
