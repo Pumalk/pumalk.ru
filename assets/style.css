@@ -47,3 +47,8 @@ fieldset input:not([type=checkbox]),fieldset select,fieldset textarea{width:100%
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
 .project-links{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}.case-role strong{color:var(--ink)}
+
+.about-profile{display:grid;grid-template-columns:clamp(7rem,15vw,10rem) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2rem)}
+.about-portrait{margin:0;border:1px solid var(--line);background:var(--white)}
+.about-portrait img{width:100%;height:auto}.about-portrait figcaption{padding:.32rem .55rem;border-top:1px solid var(--line);color:var(--muted);font:.82rem/1.35 var(--mono)}
+@media(max-width:425px){.about-profile{grid-template-columns:minmax(5rem,31%) minmax(0,1fr);gap:.8rem}.about-profile .lead{font-size:1rem}}
