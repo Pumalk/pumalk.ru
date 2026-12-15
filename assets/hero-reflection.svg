@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="460" viewBox="0 0 560 460">
+  <style>
+    .leaf{opacity:0}
+    @media(prefers-reduced-motion:no-preference){
+      .sun{animation:rise 2.45s cubic-bezier(.15,.55,.3,1) .12s both}
+      .water-a{animation:drift-a 3.2s ease-in-out .36s both}
+      .water-b{animation:drift-b 3.1s ease-in-out .67s both}
+      .water-c{animation:drift-a 3s ease-in-out .91s both}
+      .leaf-a{animation:leaf-a 2.65s ease-in-out 1.15s both}
+      .leaf-b{animation:leaf-b 2.35s ease-in-out 1.82s both}
+    }
+    @keyframes rise{from{transform:translateY(42px)}to{transform:translateY(0)}}
+    @keyframes drift-a{0%,100%{transform:translateX(0)}25%{transform:translateX(20px)}58%{transform:translateX(-11px)}}
+    @keyframes drift-b{0%,100%{transform:translateX(0)}25%{transform:translateX(-22px)}65%{transform:translateX(9px)}}
+    @keyframes leaf-a{0%{opacity:0;transform:translate(0,0) rotate(-18deg)}22%{opacity:.79}63%{opacity:.7;transform:translate(22px,29px) rotate(34deg)}100%{opacity:0;transform:translate(56px,70px) rotate(72deg)}}
+    @keyframes leaf-b{0%{opacity:0;transform:translate(0,0) rotate(28deg)}20%{opacity:.72}56%{opacity:.65;transform:translate(-20px,29px) rotate(-3deg)}100%{opacity:0;transform:translate(-49px,59px) rotate(-50deg)}}
+  </style>
+  <defs>
+    <clipPath id="hero-horizon"><path d="M140 48h280v182H140z"/></clipPath>
+    <clipPath id="hero-water"><path d="M142 245h276c-11 60-67 116-138 116s-127-56-138-116z"/></clipPath>
+  </defs>
+  <g clip-path="url(#hero-horizon)"><path class="sun" d="M144 230a136 136 0 0 1 272 0Z" fill="#b82b31"/></g>
+  <g clip-path="url(#hero-water)" fill="#147d74">
+    <g class="water-a"><path d="M99 245q74 8 163 0t194 0v12q-105-6-194 0t-163 0zM105 306q84 5 170 0t181 0v5q-95-5-181 0t-170 0z"/><path d="M257 252q26-3 58-2" stroke="#fffdf8" stroke-opacity=".40" stroke-width="1.6" fill="none"/></g>
+    <g class="water-b"><path d="M99 270q87-6 164 0t190 0v10q-113 6-190 0t-164 0zM104 320q87 3 163-1t187 1v5q-111-6-187 0t-163 0z"/><path d="M167 276q28-2 64-1" stroke="#fffdf8" stroke-opacity=".38" stroke-width="1.6" fill="none"/></g>
+    <g class="water-c"><path d="M95 288q87 6 172 0t185 0v7q-100-5-185 0t-172 0zM110 336q90-4 170 0t165 0v4q-85 4-165 0t-170 0zM110 349h335v3H110z"/><path d="M317 292q26-3 45-3" stroke="#fffdf8" stroke-opacity=".37" stroke-width="1.5" fill="none"/></g>
+  </g>
+  <path d="m122 184-48 61 48 61m316-122 48 61-48 61" fill="none" stroke="#181d1b" stroke-width="8" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M33 245h24m446 0h24M280 48V69m0 308v21" fill="none" stroke="#989d90" stroke-width="1.3"/>
+  <path d="M252 413h56" stroke="#147d74" stroke-width="2.6"/>
+  <g transform="translate(82 98)"><path class="leaf leaf-a" fill="#b82b31" d="M0 0c11-4 15 3 16 11C7 11 1 7 0 0z"/></g>
+  <g transform="translate(485 103)"><path class="leaf leaf-b" fill="#147d74" d="M0 0c-2 8-7 11-15 12C-15 4-7 0 0 0z"/></g>
+</svg>

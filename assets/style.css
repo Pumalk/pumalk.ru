@@ -52,3 +52,19 @@ fieldset input:not([type=checkbox]),fieldset select,fieldset textarea{width:100%
 .about-portrait{margin:0;border:1px solid var(--line);background:var(--white)}
 .about-portrait img{width:100%;height:auto}.about-portrait figcaption{padding:.32rem .55rem;border-top:1px solid var(--line);color:var(--muted);font:.82rem/1.35 var(--mono)}
 @media(max-width:425px){.about-profile{grid-template-columns:minmax(5rem,31%) minmax(0,1fr);gap:.8rem}.about-profile .lead{font-size:1rem}}
+
+.reflection-hero{grid-template-columns:1fr 1fr;gap:clamp(1.8rem,5vw,5rem);min-height:calc(100svh - 5rem)}
+.reflection-hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3.8rem,8.65vw,7.8rem);font-weight:500;line-height:.91;letter-spacing:-.051em}
+.reflection-hero .hero-copy{gap:1.55rem}
+.reflection-hero .label{margin-bottom:0}
+.reflection-hero .lead{max-width:29rem}
+.reflection-hero .hero-visual{border:0;box-shadow:none;background:transparent}
+.reflection-hero .hero-visual img{width:100%;height:auto}
+@media(max-width:767px){
+ .reflection-hero{grid-template-columns:1fr;min-height:0;gap:0;padding-top:2.1rem;padding-bottom:1.3rem}
+ .reflection-hero h1{font-size:clamp(3.55rem,14vw,6rem)}
+ .reflection-hero .hero-copy{gap:1.05rem}
+ .reflection-hero .hero-visual{width:min(92%,25rem);max-width:unset;margin-top:.35rem}
+}
+
+.reflection-hero .hero-copy > *, .reflection-hero .hero-visual{animation:none}
