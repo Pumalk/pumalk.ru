@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>pumalk · Разработка сайтов на HTML, CSS и JavaScript</title>
-  <meta name="description" content="pumalk: разработка лендингов, простых сайтов и вёрстка по макету на HTML, CSS и JavaScript. Портфолио, ориентировочные цены и контакты.">
+  <title>pumalk · Лендинги с брифом, боты и автоматизация</title>
+  <meta name="description" content="pumalk: лендинги с брифом для заявок, Telegram-боты и простая автоматизация для малого бизнеса. Портфолио, цены и контакт.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f8f6f0">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="pumalk">
-  <meta property="og:title" content="pumalk · Разработка сайтов">
-  <meta property="og:description" content="Адаптивные лендинги, простые сайты и вёрстка по макету.">
+  <meta property="og:title" content="pumalk · Лендинги с брифом">
+  <meta property="og:description" content="Лендинг с коротким брифом: заказчик сразу рассказывает о задаче, а не только оставляет телефон.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js" defer></script>
@@ -22,16 +22,30 @@
 <main id="main">
   <section class="wrap hero reflection-hero" aria-labelledby="title">
     <div class="hero-copy">
-      <p class="label"><span></span> HTML / CSS / JAVASCRIPT</p>
-      <h1 id="title">Сайты<br>по делу<span class="accent">.</span></h1>
-      <p class="lead">Я pumalk. Делаю лендинги, сайты-визитки и вёрстку по макету. Забочусь о том, чтобы сайт был понятным и на телефоне, и на компьютере.</p>
-      <a class="button" href="#portfolio">Смотреть работы</a>
+      <p class="label"><span></span> САЙТЫ ДЛЯ МАЛОГО БИЗНЕСА</p>
+      <h1 id="title">Лендинги<br>с брифом<span class="accent">.</span></h1>
+      <p class="lead">Делаю лендинги, где клиент сразу описывает задачу, а не просто оставляет телефон. Можно отдельно подключить уведомления о новых заявках.</p>
+      <div class="hero-actions">
+        <a class="button" href="mailto:lebedevkirill290@mail.ru?subject=%D0%9B%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3%20%D1%81%20%D0%B1%D1%80%D0%B8%D1%84%D0%BE%D0%BC">Написать о проекте</a>
+        <a class="button secondary" href="#portfolio">Смотреть работы</a>
+      </div>
     </div>
     <div class="hero-visual">
       <picture>
         <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-reflection-static.svg">
         <img src="assets/hero-reflection.svg" alt="" width="560" height="460" fetchpriority="high">
       </picture>
+    </div>
+  </section>
+  <section class="band offer-band" id="offer" aria-labelledby="offer-title">
+    <div class="wrap section">
+      <div class="section-head"><div><p class="label"><span></span> ЛЕНДИНГ С БРИФОМ</p><h2 id="offer-title">Заявка с деталями</h2></div><p>Для бизнеса, которому важно понять задачу клиента до первого звонка.</p></div>
+      <div class="services offer-parts">
+        <article><h3>Лендинг</h3><p>Одна адаптивная страница: объясняет, что вы предлагаете, и ведёт к заявке. Работаю по вашим материалам или готовому макету.</p></article>
+        <article><h3>Короткий бриф</h3><p>Клиент сразу указывает цель, бюджет и примерный объём. Сроки и материалы можно добавить по желанию.</p></article>
+        <article><h3>Уведомления</h3><p>Можно отправлять номер новой заявки в MAX или на почту, а подробности смотреть в закрытом кабинете.</p></article>
+      </div>
+      <p class="muted note">Связка с MAX и почтой проверена в локальном демо с симуляцией отправки. Подключение на стороне заказчика и размещение данных в РФ согласуем отдельно.</p>
     </div>
   </section>
   <section class="section wrap" id="portfolio" aria-labelledby="portfolio-heading">
@@ -69,7 +83,7 @@
       <div><dt>Сайт под ключ</dt><dd>от 20&nbsp;000&nbsp;₽</dd></div>
       <div><dt>Лендинг</dt><dd>от 15&nbsp;000&nbsp;₽</dd></div>
       <div><dt>Вёрстка по макету</dt><dd>от 15&nbsp;000&nbsp;₽ <small>за страницу</small></dd></div>
-    </dl><p>В стартовую цену входят адаптивная вёрстка, базовые анимации, метатеги и структура заголовков. Форму оцениваю отдельно. Итоговая стоимость зависит от объёма задачи.</p>
+    </dl><p>В стартовую цену входят адаптивная вёрстка, базовые анимации, метатеги и структура заголовков. Форму, бота и уведомления оцениваю отдельно. Итоговая стоимость зависит от объёма задачи.</p>
     <button type="button" class="button secondary" disabled>Оставить заявку</button> <p class="muted note">Отправка заявок временно недоступна.</p></div>
   </div></section>
   <section class="section wrap section-split" aria-labelledby="stack-title">
@@ -82,7 +96,9 @@
       <article><span aria-hidden="true">&lt; / &gt;</span><h3>Сайт под ключ</h3><p>Соберу до трёх простых страниц, чтобы представить услугу, команду или проект.</p></article>
       <article><span aria-hidden="true">[ · ]</span><h3>Лендинг</h3><p>Сверстаю одну страницу, которая объясняет предложение и ведёт к целевому действию.</p></article>
       <article><span aria-hidden="true">{ }</span><h3>Вёрстка по макету</h3><p>Перенесу готовый макет в адаптивную страницу. Стоимость всего макета определю после оценки.</p></article>
-    </div><p class="muted">Дизайн с нуля, сложные интеграции и бэкенд не выполняю. Форму заявки оцениваю отдельно.</p>
+      <article><span aria-hidden="true">&lt; &gt;</span><h3>Telegram-боты</h3><p>Боты для базовых сценариев: запись на услуги, напоминания и ответы на частые вопросы.</p></article>
+      <article><span aria-hidden="true">[ + ]</span><h3>Простая автоматизация</h3><p>Соберу короткую цепочку действий, например приём заявки и уведомление ответственного.</p></article>
+    </div><p class="muted">Дизайн с нуля и сложные серверные проекты не беру. Интеграции и формат поддержки обсуждаем отдельно.</p>
   </section>
   <section class="band" id="about" aria-labelledby="about-title"><div class="section wrap section-split">
     <div><p class="label"><span></span> ОБО МНЕ</p><h2 id="about-title">Я pumalk</h2></div>
@@ -95,7 +111,7 @@
     </div>
   </div></section>
   <section class="section wrap" aria-labelledby="contact-title" id="contacts">
-    <div class="section-head"><div><p class="label"><span></span> КОНТАКТЫ</p><h2 id="contact-title">Связаться</h2></div><p>Контактные данные ниже временные и пока не кликабельны.</p></div>
+    <div class="section-head"><div><p class="label"><span></span> КОНТАКТЫ</p><h2 id="contact-title">Связаться</h2></div><p>Для обсуждения проекта напишите на почту. Можно коротко указать задачу, бюджет и желаемый срок.</p></div>
     <div class="contact-grid">
       <div class="form-panel">
         <h3>Бриф на разработку</h3><p id="form-intro">Коротко расскажите о задаче, чтобы я мог оценить объём работ.</p><p id="form-status">Отправка брифа пока недоступна.</p>
@@ -126,7 +142,11 @@
         <p><a href="docs/consent.html">Читать текст согласия</a></p>
         <p class="note muted">При запуске формы для защиты от спама понадобится принять cookie.</p>
       </div>
-      <aside class="contact-panel" aria-label="Прямые контакты"><h3>Напрямую</h3><dl><div><dt>Telegram</dt><dd>@pumalk</dd></div><div><dt>GitHub</dt><dd>pumalk</dd></div><div><dt>Телефон</dt><dd>+7 (XXX) XXX-XX-XX</dd></div></dl><p class="note">Заглушки до подтверждения контактов.</p></aside>
+      <aside class="contact-panel" aria-label="Прямой контакт">
+        <h3>Написать напрямую</h3>
+        <p><a class="contact-email" href="mailto:lebedevkirill290@mail.ru?subject=%D0%9B%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3%20%D1%81%20%D0%B1%D1%80%D0%B8%D1%84%D0%BE%D0%BC">lebedevkirill290@mail.ru</a></p>
+        <p class="note">Почта работает отдельно от брифа на сайте.</p>
+      </aside>
     </div>
   </section>
 </main>

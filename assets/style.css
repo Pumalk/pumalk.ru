@@ -76,3 +76,8 @@ fieldset input:not([type=checkbox]),fieldset select,fieldset textarea{width:100%
 .brief-extra summary span{font-size:.8rem;color:var(--muted);font-weight:500;margin-inline-start:.35rem}
 .brief-extra summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .brief-extra-fields{display:grid;gap:.8rem;padding:.1rem .85rem .85rem}
+
+.hero-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.offer-band .note{max-width:52rem}
+.contact-panel .contact-email{color:var(--white);overflow-wrap:anywhere;font-weight:650}
+.contact-panel .contact-email:focus-visible{outline-color:#a1e0d1}

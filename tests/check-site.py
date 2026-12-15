@@ -28,6 +28,10 @@ for file in [root/'index.html', *sorted((root/'docs').glob('*.html'))]:
             if key not in a:
                 continue
             link = urlsplit(a[key])
+            if link.scheme == 'mailto':
+                assert tag == 'a' and key == 'href' and file.name == 'index.html', (file, a[key])
+                assert link.path == 'lebedevkirill290@mail.ru', (file, a[key])
+                continue
             if link.scheme or link.netloc:
                 assert tag == 'a' and key == 'href' and file.name == 'index.html' and a[key] in portfolio_links, (file, a[key])
                 continue
