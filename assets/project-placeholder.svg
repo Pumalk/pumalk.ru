@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="t">
+<title id="t">Временная обложка учебного сайта-визитки</title>
+<rect width="720" height="405" fill="#e9e6db"/>
+<path d="M105 64h510v273H105z" fill="#faf8f3" stroke="#202522" stroke-width="2"/>
+<path d="M105 99h510" stroke="#202522" stroke-width="2"/>
+<circle cx="125" cy="82" r="4" fill="#b82b31"/><circle cx="140" cy="82" r="4" fill="#147d74"/><circle cx="155" cy="82" r="4" fill="#b4b8af"/>
+<path d="M145 162h198m-198 24h152m-152 38h166m-166 15h116" stroke="#303934" stroke-width="6" opacity=".52"/>
+<path d="M145 265h92v25h-92z" fill="#147d74"/><circle cx="481" cy="207" r="65" fill="#b82b31"/>
+<path d="m463 188-19 19 19 19m36-38 19 19-19 19m-12-47-10 56" stroke="#fffdf8" stroke-width="5" fill="none"/>
+</svg>

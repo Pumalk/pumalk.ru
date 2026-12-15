@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 528">
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#242925" opacity=".13"/></pattern>
+<clipPath id="disc"><circle cx="270" cy="252" r="127"/></clipPath>
+</defs>
+<rect width="540" height="528" fill="#eeeae1"/><rect width="540" height="528" fill="url(#grid)"/>
+<path d="M24 64V24h40m412 0h40v40M24 464v40h40m412 0h40v-40" fill="none" stroke="#202522" opacity=".7"/>
+<circle cx="270" cy="252" r="127" fill="#b82b31"/>
+<path d="M90 294h360m-360 13h360m-360 13h360m-360 13h360m-360 13h360m-360 13h360m-360 13h360" clip-path="url(#disc)" stroke="#eeeae1" stroke-width="2" opacity=".66"/>
+<path d="m163 192-59 60 59 60m214-120 59 60-59 60m-91-72-32 82" fill="none" stroke="#222724" stroke-width="11" stroke-linecap="square" stroke-linejoin="round"/>
+<path d="m291 226-32 82" fill="none" stroke="#fffdf8" stroke-width="10" stroke-linecap="square"/>
+<path d="M330 402h79m-39 14h39" stroke="#147d74" stroke-width="4"/>
+<path d="M94 111h63m-63 13h38" stroke="#222724" stroke-width="2" opacity=".65"/>
+<path d="M74 421h119m-119 14h76m-76 14h99" stroke="#222724" opacity=".4"/>
+<circle cx="433" cy="114" r="8" fill="#147d74"/>
+</svg>

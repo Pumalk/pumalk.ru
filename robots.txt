@@ -1,0 +1,3 @@
+# Preview pages carry noindex in their HTML. Allow crawl so that robots can read it.
+User-agent: *
+Allow: /
