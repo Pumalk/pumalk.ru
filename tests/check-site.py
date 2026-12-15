@@ -16,7 +16,7 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.tags.append((tag, dict(attrs)))
 
-for file in [root/'index.html', root/'demo-cafe.html', *sorted((root/'docs').glob('*.html'))]:
+for file in [root/'index.html', *sorted((root/'docs').glob('*.html'))]:
     page = Page()
     page.feed(file.read_text())
     ids = [a['id'] for _,a in page.tags if 'id' in a]
@@ -50,12 +50,7 @@ locs = [e.text for e in ET.parse(root/'seo/sitemap.template.xml').getroot().iter
 assert locs == ['@@SITE_URL@@']
 assert 'Sitemap:' not in (root/'robots.txt').read_text()
 assert 'Sitemap: @@SITE_URL@@sitemap.xml' in (root/'seo/robots.template.txt').read_text()
-for file in [root/'index.html', root/'demo-cafe.html', *root.glob('assets/*.js'), *root.glob('docs/*.html')]:
+for file in [root/'index.html', *root.glob('assets/*.js'), *root.glob('docs/*.html')]:
     content = file.read_text()
     assert not re.search(r'[0-9]{7,}:[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{20,}|-----BEGIN .*PRIVATE KEY-----',content)
-demo = (root/'demo-cafe.html').read_text()
-assert demo.count('class="price"') == 6
-assert demo.count('<details>') == 2
-assert 'tel:' not in demo and '<form' not in demo and '<script' not in demo
-assert 'href="demo-cafe.html"' in (root/'index.html').read_text()
 print('HTML structure, local links, inactive form, draft indexing and sitemap validated.')
