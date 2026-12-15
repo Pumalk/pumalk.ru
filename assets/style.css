@@ -81,3 +81,14 @@ fieldset input:not([type=checkbox]),fieldset select,fieldset textarea{width:100%
 .offer-band .note{max-width:52rem}
 .contact-panel .contact-email{color:var(--white);overflow-wrap:anywhere;font-weight:650}
 .contact-panel .contact-email:focus-visible{outline-color:#a1e0d1}
+
+/* Cafe offer sits alongside the existing general services and case studies. */
+.reflection-hero h1{font-size:clamp(2.85rem,5.75vw,6.45rem);text-wrap:balance}
+.cafe-process{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.cafe-process article{padding:clamp(1rem,3vw,2rem);background:var(--white);border:1px solid var(--line);border-top:2px solid var(--teal)}
+.cafe-process article>span{display:block;color:var(--red);font:700 .95rem/1.35 var(--mono);margin-bottom:.75rem}
+.cafe-process h3{margin-bottom:.65rem}
+.cafe-process p{color:var(--muted)}
+.cafe-scope{margin-block:1.15rem .9rem}
+#cafe .hero-actions{align-items:center}
+@media(max-width:767px){.cafe-process{grid-template-columns:1fr}}

@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  --paper: #f9f2e7;
+  --cream: #fffaf0;
+  --forest: #1d372d;
+  --ink: #20342b;
+  --muted: #4a5449;
+  --orange: #ed9364;
+  --line: #c9c4b4;
+  font: 100%/1.55 system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box }
+body, h1, h2, h3, h4, p, dl, dd, ul { margin: 0 }
+body { color: var(--ink); background: var(--paper) }
+a { color: inherit; text-underline-offset: .22em }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+.wrap { width: min(91%, 69rem); margin-inline: auto }
+.skip { position: absolute; transform: translateY(-180%); background: var(--cream); padding: .5rem 1rem; z-index: 4 }
+.skip:focus { transform: none }
+.demo-strip { background: #eedece; border-bottom: 1px solid var(--line); font-size: .86rem }
+.demo-strip .wrap, .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .45rem 1rem; padding-block: .85rem }
+.demo-strip span { font-weight: 650 }
+.intro { background: var(--forest); color: var(--cream) }
+.intro-grid { display: grid; align-items: center; grid-template-columns: 1.12fr .88fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(2.6rem, 8vw, 6.4rem) }
+.eyebrow { font: 650 .77rem/1.45 ui-monospace, monospace; letter-spacing: .065em; margin-bottom: .95rem }
+.intro .eyebrow { color: #f3bb91 }
+.intro .eyebrow span { display: inline-block; margin-right: .25rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--orange) }
+h1, h2 { font-family: Georgia, serif; font-weight: 600; letter-spacing: -.055em; line-height: .96 }
+h1 { font-size: clamp(3.55rem, 9.65vw, 8.5rem) }
+h1 span { color: var(--orange) }
+h2 { font-size: clamp(2.65rem, 6vw, 4.9rem) }
+.intro-copy { max-width: 24rem; margin-top: 1.15rem; color: #f2e2cf; font-size: clamp(1.05rem, 2vw, 1.22rem) }
+.actions, .categories { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.4rem }
+.pill, .categories a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.85rem; padding: .55rem 1rem; text-decoration: none; border: 1px solid currentColor; border-radius: 2rem; font-weight: 700 }
+.primary { color: #1d261d; background: var(--orange); border-color: var(--orange) }
+.primary:hover { background: #ffb18a }
+.outline:hover { background: #365447 }
+.art { width: 100%; max-width: 31rem; justify-self: center }
+.art svg { display: block; width: 100%; height: auto }
+.art p { margin-top: .55rem; text-align: center; color: #f3bb91; font: .73rem/1.35 ui-monospace, monospace; letter-spacing: .1em }
+.menu { padding-block: clamp(2.75rem, 7vw, 5.4rem) }
+.heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem }
+.heading>p, .dishes p, .portion { color: var(--muted) }
+.categories { margin-bottom: 1.7rem }
+.categories a { min-height: 2.75rem; background: var(--cream) }
+.categories a:hover { background: #e9ddc9 }
+.menu section { scroll-margin-block: 1rem }
+.menu section + section { margin-top: 1.8rem }
+h3 { font-size: 1.45rem; line-height: 1.2; margin-bottom: .75rem }
+.dishes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .7rem; list-style: none; padding: 0 }
+.dishes li { display: grid; gap: .45rem; align-content: start; padding: .95rem; border: 1px solid var(--line); background: var(--cream) }
+.dishes li>div { display: flex; align-items: baseline; justify-content: space-between; gap: .55rem }
+h4 { line-height: 1.25; font-size: 1.04rem }
+.price { flex: none; font-weight: 780; white-space: nowrap }
+.portion { font-size: .82rem }
+.visit { padding-block: clamp(2.5rem, 6vw, 4.8rem); background: #eedece; border-block: 1px solid var(--line) }
+.visit-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: 2rem }
+.visit dl { margin-top: 1.25rem }
+.visit dl>div+div { margin-top: .65rem }
+.visit dt { font-weight: 700 }
+.guest-actions { display: grid; gap: .7rem }
+.guest-actions details { border: 1px solid var(--line); background: var(--cream) }
+.guest-actions summary { cursor: pointer; min-height: 2.8rem; padding: .65rem .85rem; font-weight: 680 }
+.guest-actions details p { padding: .15rem .85rem .75rem; color: var(--muted) }
+.footer { font-size: .86rem; padding-block: 1.25rem }
+@media (max-width: 760px) {
+  .intro-grid, .visit-grid { grid-template-columns: 1fr }
+  .art { max-width: 23rem }
+  .dishes { grid-template-columns: 1fr }
+}

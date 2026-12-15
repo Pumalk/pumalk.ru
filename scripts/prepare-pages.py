@@ -31,6 +31,9 @@ tag = '<meta name="robots" content="noindex, nofollow">'
 home = (source/'index.html').read_text(encoding='utf-8')
 if home.count(tag) != 1 or any(x in home for x in ('rel="canonical"', 'property="og:url"', 'application/ld+json')):
     parser.error('Unexpected SEO metadata on source homepage.')
+demo = source/'demo-cafe.html'
+if tag not in demo.read_text(encoding='utf-8'):
+    parser.error('The fictional cafe demo must be marked noindex.')
 for pth in (source/'docs').glob('*.html'):
     if tag not in pth.read_text(encoding='utf-8'):
         parser.error('Public build expects draft documents marked noindex.')
@@ -41,6 +44,9 @@ schema = {
     '@context':'https://schema.org','@graph':[
         business,
         {'@type':'WebSite','@id':base+'#website','url':base,'name':'pumalk','inLanguage':'ru','publisher':{'@id':business['@id']}},
+        {'@type':'Service','@id':base+'#cafe-service','name':'Разработка сайтов для кафе и ресторанов',
+         'description':'Мобильное меню с ценами, часы работы, маршрут и звонок.',
+         'areaServed':{'@type':'City','name':'Улан-Удэ'},'url':base+'#cafe','provider':{'@id':business['@id']}},
         {'@type':'Service','@id':base+'#landing-service','name':'Разработка лендингов с формой заявки',
          'description':'Адаптивные лендинги с коротким брифом для заявок.',
          'url':base+'#offer','provider':{'@id':business['@id']}},
@@ -61,6 +67,7 @@ dist.mkdir()
 for name in ('assets','docs'):
     shutil.copytree(source/name, dist/name)
 shutil.copy2(source/'.nojekyll',dist/'.nojekyll')
+shutil.copy2(demo, dist/demo.name)
 (dist/'index.html').write_text(home.replace(tag,metadata,1),encoding='utf-8')
 for file, template, url in [('robots.txt','robots.template.txt',base),('sitemap.xml','sitemap.template.xml',escape(base))]:
     text=(source/'seo'/template).read_text(encoding='utf-8')
