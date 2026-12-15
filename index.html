@@ -98,21 +98,29 @@
     <div class="section-head"><div><p class="label"><span></span> КОНТАКТЫ</p><h2 id="contact-title">Связаться</h2></div><p>Контактные данные ниже временные и пока не кликабельны.</p></div>
     <div class="contact-grid">
       <div class="form-panel">
-        <h3>Заявка на разработку</h3><p id="form-status">Отправка заявок временно недоступна.</p>
-        <form aria-describedby="form-status" id="project-form">
+        <h3>Бриф на разработку</h3><p id="form-intro">Коротко расскажите о задаче, чтобы я мог оценить объём работ.</p><p id="form-status">Отправка брифа пока недоступна.</p>
+        <form aria-describedby="form-intro form-status" id="project-form">
           <fieldset disabled>
-            <legend class="sr-only">Данные заявки (отправка отключена)</legend>
+            <legend class="sr-only">Краткий бриф (отправка отключена)</legend>
             <label>Имя / ник <input autocomplete="nickname" name="name"></label>
             <label>Телефон <input type="tel" autocomplete="tel" name="phone" placeholder="+7 900 000-00-00" required></label>
             <label>Тип проекта <select name="type" id="project-type"><option value="">Не выбрано</option><option>Сайт под ключ</option><option>Лендинг</option><option>Вёрстка по макету</option><option value="other">Другое</option></select></label>
             <label id="other-project" hidden>Уточните тип проекта <input name="other" disabled></label>
             <label>Бюджет <select name="budget" required><option value="">Диапазоны уточняются</option></select></label>
             <label>Количество страниц <select name="pages" required><option value="">Варианты уточняются</option></select></label>
-            <label>Срок <select name="deadline"><option value="">Не выбрано</option><option>Срочно</option><option>Гибко</option></select></label>
-            <label class="wide">Описание задачи <textarea name="details" rows="3"></textarea></label>
-            <label class="wide">Ссылка на примеры / референсы <input type="url" name="reference" placeholder="https://"></label>
+            <label class="wide">Цель сайта <select name="goal"><option value="">Выберите основную цель</option><option value="introduce">Представить себя или компанию</option><option value="showcase">Показать услуги или работы</option><option value="inquiries">Получать обращения</option><option value="undecided">Пока не определился</option></select></label>
+            <label class="wide">Что вы предлагаете и кому? <textarea name="offer" rows="2" placeholder="Например: онлайн-уроки английского для взрослых"></textarea></label>
+            <details class="brief-extra wide">
+              <summary>Добавить детали <span>необязательно</span></summary>
+              <div class="brief-extra-fields">
+                <label>Какие разделы или возможности нужны? <textarea name="details" rows="2" placeholder="Например: услуги, цены, примеры работ и контакты"></textarea></label>
+                <label>Что уже готово? <input name="materials" placeholder="Например: макет и логотип есть, тексты в работе"></label>
+                <label>Срок <select name="deadline"><option value="">Не выбрано</option><option>Срочно</option><option>Гибко</option></select></label>
+                <label>Ссылка на пример <input type="url" name="reference" placeholder="https://"></label>
+              </div>
+            </details>
             <label class="wide check"><input type="checkbox" name="consent" required> Согласие на обработку персональных данных</label>
-            <button type="button" class="button secondary" disabled>Отправить</button>
+            <button type="button" class="button secondary" disabled>Отправить бриф</button>
           </fieldset>
         </form>
         <p><a href="docs/consent.html">Читать текст согласия</a></p>

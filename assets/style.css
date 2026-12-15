@@ -68,3 +68,11 @@ fieldset input:not([type=checkbox]),fieldset select,fieldset textarea{width:100%
 }
 
 .reflection-hero .hero-copy > *, .reflection-hero .hero-visual{animation:none}
+
+#form-intro{margin-bottom:.55rem}
+#form-status{margin:0 0 1.15rem;color:var(--muted);font-size:.875rem}
+.brief-extra{border:1px solid var(--line);background:var(--wash);min-width:0}
+.brief-extra summary{padding:.75rem .85rem;cursor:pointer;font-weight:650}
+.brief-extra summary span{font-size:.8rem;color:var(--muted);font-weight:500;margin-inline-start:.35rem}
+.brief-extra summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.brief-extra-fields{display:grid;gap:.8rem;padding:.1rem .85rem .85rem}
